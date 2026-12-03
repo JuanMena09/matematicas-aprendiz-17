@@ -66,7 +66,7 @@ La bitácora de prompts debe complementarse con los prompts formales de seis par
 
 Las pruebas automatizadas del servicio de proporciones y del simulador se ejecutaron con Maven y finalizaron correctamente.
 
-Queda pendiente realizar la prueba de mutación exigida por la guía: introducir intencionalmente un error en una regla, comprobar que una prueba lo detecte y revertir el cambio.
+Prueba de mutación realizada en la regla de tres: se cambió temporalmente HALF_UP por DOWN. La prueba reglaDeTresRedondeaCuatroDecimales detectó el error porque esperaba 0.6667 y recibió 0.6666. Después se restauró el código original y se ejecutaron nuevamente todas las pruebas, obteniendo BUILD SUCCESS.
 
 ## 6. Integración con el compañero
 
@@ -94,3 +94,4 @@ Primero revisaría todos los contratos y sus reglas antes de crear los proyectos
 Dividiría el desarrollo en funcionalidades pequeñas, escribiría pruebas para cada regla y revisaría las propuestas de IA antes de aceptarlas.
 
 Aprendí que las pruebas permiten encontrar errores y que respetar el contrato es fundamental para integrar servicios desarrollados por diferentes personas.
+
