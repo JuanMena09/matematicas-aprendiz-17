@@ -95,3 +95,13 @@ Dividiría el desarrollo en funcionalidades pequeñas, escribiría pruebas para 
 
 Aprendí que las pruebas permiten encontrar errores y que respetar el contrato es fundamental para integrar servicios desarrollados por diferentes personas.
 
+
+### Segunda prueba de mutación: simulador
+
+Se modificó temporalmente el inicio predeterminado de los capítulos de 1 a 0.
+
+La prueba inicioPredeterminado detectó el error porque esperaba el número 1 y recibió el número 0.
+
+Se restauró el código original y se ejecutaron nuevamente todas las pruebas del simulador, obteniendo BUILD SUCCESS.
+
+Resultado: mutación detectada correctamente.
